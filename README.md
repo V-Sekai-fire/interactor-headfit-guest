@@ -1,4 +1,4 @@
-# interactor-headfit
+# interactor-headfit-guest
 
 The head fit as a sandboxed guest program: it fits the parametric body model's head and transfers a shared facial-expression set onto it.
 
@@ -24,6 +24,10 @@ python3 tests/headfit/check_elf.py build/rv64/headfit
 ```
 
 It is built for a double-precision Godot. The `guest` workflow builds it on every push and uploads it as the artifact `headfit-elf-<commit>`.
+
+## Status
+
+The `guest` workflow builds `headfit.elf`. The `nix` workflow builds it again with pinned inputs and releases it from `main`.
 
 ## Licence
 
