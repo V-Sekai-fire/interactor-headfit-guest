@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-headfit-guest"
+abstract: "The head fit as a sandboxed guest program: it fits the parametric body model's head and transfers a shared facial-expression set onto it."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: MIT
+repository-code: "https://github.com/V-Sekai-fire/interactor-headfit-guest"
