@@ -9,6 +9,12 @@ It fits the head of the parametric body model to a target and carries facial exp
 ## Build and run
 
 ```sh
+tools/build.sh --out build
+```
+
+This writes the ELF with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace.
+
+```sh
 kernels/headfit/gen.sh
 tests/headfit/build.sh
 ```
